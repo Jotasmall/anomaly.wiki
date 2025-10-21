@@ -75,10 +75,17 @@ Explore the dashboard in your browser (React component)
 
 💡 Key Features:
 ✅ Handles irregular timestamps and missing data
+
 ✅ Captures Colombia's bimodal seasonal patterns
+
 ✅ Three complementary anomaly detection methods
+
 ✅ Comprehensive visualization and export
+
 ✅ Production-ready with error handling
+
 ✅ Fully documented and tested
+
 ✅ Extensible for custom regional patterns
+
 All scripts are ready to download and run immediately. The code is well-commented, follows best practices, and includes extensive error handling for real-world use!
